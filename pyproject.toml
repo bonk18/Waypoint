@@ -2,7 +2,7 @@
 name = "desktop-workflow-agent"
 version = "0.1.0-alpha.1"
 description = "AI-powered autonomous desktop workflow agent MVP"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11"
 dependencies = [
   "fastapi>=0.115.0,<0.116",
   "uvicorn[standard]>=0.30.0,<0.35",
@@ -19,7 +19,7 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-pythonpath = ["backend"]
+pythonpath = [".", "backend"]
 testpaths = ["backend/tests"]
 
 [tool.setuptools.packages.find]

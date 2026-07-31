@@ -66,7 +66,7 @@ def main() -> int:
         before = (root / "keep.txt").read_bytes()
         try:
             asyncio.run(generate_plan(
-                "Organize files",
+                "Organize files and zip them",
                 workspace,
                 Settings(deterministic_fallback_enabled=False),
                 "ollama",

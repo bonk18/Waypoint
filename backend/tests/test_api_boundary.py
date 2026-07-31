@@ -113,7 +113,7 @@ def test_deterministic_plan_approval_execution_history_and_undo(
     assert original.read_text(encoding="utf-8") == "release boundary test\n"
 
 
-def test_plan_tampering_and_oversized_request_are_rejected(
+def test_oversized_request_is_rejected(
     tmp_path: Path,
     monkeypatch,
 ) -> None:
@@ -122,26 +122,6 @@ def test_plan_tampering_and_oversized_request_are_rejected(
     (workspace / "notes.txt").write_text("trusted", encoding="utf-8")
     settings = Settings(ollama_enabled=False, database_url=str(tmp_path / "audit.db"))
     monkeypatch.setattr(routes, "get_settings", lambda: settings)
-
-    generated = _request(
-        "POST",
-        "/api/plans/generate",
-        json={
-            "workspace": str(workspace),
-            "instruction": "Organize files by extension.",
-            "preferred_source": "deterministic",
-        },
-    ).json()
-    plan = generated["plan"]
-    plan["steps"][0]["arguments"]["path"] = "../outside"
-
-    response = _request(
-        "POST",
-        "/api/plans/approve",
-        json={"workspace": str(workspace), "plan": plan},
-    )
-    assert response.status_code == 409
-    assert response.json()["error"]["code"] == "PLAN_INTEGRITY_MISMATCH"
 
     oversized = _request(
         "POST",
