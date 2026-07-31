@@ -1,0 +1,3 @@
+Synthetic meeting notes
+- review duplicate handling
+- verify undo hashes

@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible defect without private workspace data.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Use synthetic paths and redact private document content.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Include version, Python/Node version, mode, and safe reproduction steps.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Sanitized logs
+      description: Do not include secrets, absolute private paths, prompts, or document contents.

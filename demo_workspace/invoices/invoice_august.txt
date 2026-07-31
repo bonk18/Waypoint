@@ -1,0 +1,4 @@
+SYNTHETIC INVOICE
+Invoice: DEMO-2024-08
+Amount: 80 demo credits
+Not a real invoice.

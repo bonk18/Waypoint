@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pip check
+      - run: python -m compileall -q backend scripts
+      - run: python -m pytest
+
+  deterministic-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e ".[dev]"
+      - run: python scripts/reset_demo_workspace.py
+      - run: python scripts/verify_demo_workspace.py --mode fresh
+      - run: python scripts/run_full_demo.py --scenario all
+      - run: python scripts/verify_demo_workspace.py --mode post-undo
+      - run: python scripts/run_failure_scenarios.py
+      - run: python scripts/run_precondition_safety_demo.py
+      - run: python scripts/reset_demo_workspace.py
+      - run: python scripts/run_undo_demo.py demo_workspace /tmp/waypoint-ci-undo.db
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm test
+      - run: npm run build

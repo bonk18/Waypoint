@@ -1,0 +1,424 @@
+{
+  "duplicate_groups": {
+    "chart-image": [
+      "images/chart.png",
+      "nested/images/chart_copy.png"
+    ],
+    "invoice-july": [
+      "invoice_july.pdf",
+      "duplicates/invoice_july_copy.pdf"
+    ],
+    "notes": [
+      "notes.txt",
+      "notes_copy.txt"
+    ]
+  },
+  "entries": [
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "metadata",
+      "path": ".desktop_agent_demo_workspace",
+      "remain_untouched": true,
+      "sha256": "407cd45d5a37e88445a762caefef4b75ac65027f44cab41b9d0e2f01137da4c0",
+      "size": 66,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "metadata",
+      "path": "BEFORE.md",
+      "remain_untouched": false,
+      "sha256": "96f620a83cdebe4ce87b08a0a1c50216c757fee6c4be80329327851c82ad9006",
+      "size": 2126,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "markdown",
+      "path": "README_draft.md",
+      "remain_untouched": false,
+      "sha256": "7d58fd3b89ff0475e41f95404b374ad8f0523372491074fed4c4398378dc1d92",
+      "size": 72,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "Trash",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "trash",
+      "path": "Trash/preexisting_trash.txt",
+      "remain_untouched": true,
+      "sha256": "e245ecf12a123db512d8ea31ce621d283fd0fd807e0b5ff5b1962eb4973f4dad",
+      "size": 64,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "__pycache__",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "build-artifact",
+      "path": "__pycache__/cache.pyc",
+      "remain_untouched": true,
+      "sha256": "95e0036cd188093ca78cb904d1a93c8512e7f4a12efcaecf3f2ad8ce69725c97",
+      "size": 29,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "archives",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "archive",
+      "path": "archives/old_export.zip",
+      "remain_untouched": false,
+      "sha256": "249bdf4f91b4b35652b155d36d6b9ea1f9ddc5a4e9c162d01f654b1cae625ade",
+      "size": 185,
+      "touched_by": [
+        "archive-project"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "build",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "build-artifact",
+      "path": "build/app.bundle.js",
+      "remain_untouched": true,
+      "sha256": "c7c3adc41baf15e9dd05ca21694aef5c94334697e88dcaeb75f8378770f976a5",
+      "size": 47,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "dist",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "build-artifact",
+      "path": "dist/index.html",
+      "remain_untouched": true,
+      "sha256": "11350fdb6b482f4527762de86c7e7edaeec5e9deec13d0305d775ef67107ec9c",
+      "size": 55,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "duplicates",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": "invoice-july",
+      "entry_type": "file",
+      "expected_category": "invoice-duplicate",
+      "path": "duplicates/invoice_july_copy.pdf",
+      "remain_untouched": false,
+      "sha256": "f43be306023f8a6f6b884babe325907568d1d1e8493f627b6006217e43533a42",
+      "size": 777,
+      "touched_by": [
+        "clean-downloads",
+        "invoice-organizer"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "images",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": "chart-image",
+      "entry_type": "file",
+      "expected_category": "image",
+      "path": "images/chart.png",
+      "remain_untouched": false,
+      "sha256": "431ced6916a2a21a156e38701afe55bbd7f88969fbbfc56d7fe099d47f265460",
+      "size": 68,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "image",
+      "path": "images/diagram.svg",
+      "remain_untouched": false,
+      "sha256": "9defdcfb87b478e14eece0b168b4017cb0ff90f6868cf50b307f186dadc209a3",
+      "size": 166,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "image",
+      "path": "images/photo.gif",
+      "remain_untouched": false,
+      "sha256": "1e85ec81b9800b4c443d39caca0d0926089a3ac201120db1ceb45b93789480b8",
+      "size": 34,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": "invoice-july",
+      "entry_type": "file",
+      "expected_category": "invoice",
+      "path": "invoice_july.pdf",
+      "remain_untouched": false,
+      "sha256": "f43be306023f8a6f6b884babe325907568d1d1e8493f627b6006217e43533a42",
+      "size": 777,
+      "touched_by": [
+        "clean-downloads",
+        "invoice-organizer"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "invoices",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "invoice",
+      "path": "invoices/invoice_august.txt",
+      "remain_untouched": false,
+      "sha256": "ff9e04e8ce844e1645b14b983d275b67044b6c35de40bd01b4bc5e47a4654a29",
+      "size": 84,
+      "touched_by": [
+        "invoice-organizer"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "malformed-pdf",
+      "path": "malformed_synthetic.pdf",
+      "remain_untouched": false,
+      "sha256": "e5bb06b77c2cf22028b18dff492cce9a35aa37f7bcdb8bad2a0f685987a06fc6",
+      "size": 60,
+      "touched_by": [
+        "clean-downloads",
+        "research-paper-organizer"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "data",
+      "path": "metrics.csv",
+      "remain_untouched": false,
+      "sha256": "9912bcccc34561eeb566d23de092d4bd0bab7849cf73baee310922ec7fb009b9",
+      "size": 41,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "nested",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "nested/images",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": "chart-image",
+      "entry_type": "file",
+      "expected_category": "image-duplicate",
+      "path": "nested/images/chart_copy.png",
+      "remain_untouched": false,
+      "sha256": "431ced6916a2a21a156e38701afe55bbd7f88969fbbfc56d7fe099d47f265460",
+      "size": 68,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "nested/reference",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "nested-data",
+      "path": "nested/reference/reference.json",
+      "remain_untouched": true,
+      "sha256": "2d48933497b007c5863b536c11f83e79f05331feac02e721bdab3f3bd9396639",
+      "size": 48,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": "notes",
+      "entry_type": "file",
+      "expected_category": "text",
+      "path": "notes.txt",
+      "remain_untouched": false,
+      "sha256": "c72808636453984000e7ab77b3e8f79111224a2bdfbce75b01a8113154614132",
+      "size": 73,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": "notes",
+      "entry_type": "file",
+      "expected_category": "text",
+      "path": "notes_copy.txt",
+      "remain_untouched": false,
+      "sha256": "c72808636453984000e7ab77b3e8f79111224a2bdfbce75b01a8113154614132",
+      "size": 73,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "research-pdf",
+      "path": "paper_alpha.pdf",
+      "remain_untouched": false,
+      "sha256": "b2b937379d167ebea23bb04faec79e5bc61b3b3574123745768734b971aa4e7a",
+      "size": 1131,
+      "touched_by": [
+        "clean-downloads",
+        "research-paper-organizer"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "research-pdf",
+      "path": "paper_largest.pdf",
+      "remain_untouched": false,
+      "sha256": "eb073fd3c3fe7b8787ab992bdb1f0cd016918b008420d72de542a7536689208a",
+      "size": 3817,
+      "touched_by": [
+        "clean-downloads",
+        "research-paper-organizer"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "data",
+      "path": "project_data.json",
+      "remain_untouched": false,
+      "sha256": "d78ea3bab4da3fef645778ea3b8e9c191ac8142c77fe54b85de4c40da02cc080",
+      "size": 56,
+      "touched_by": [
+        "clean-downloads"
+      ]
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "temp",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "temporary",
+      "path": "temp/session.tmp",
+      "remain_untouched": true,
+      "sha256": "0afb1266b8bf460af7ed92593f6dbec3c681eb298c053b1e095fb09b93c3d2f9",
+      "size": 33,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "directory",
+      "expected_category": "directory",
+      "path": "untouched",
+      "remain_untouched": false,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "untouched",
+      "path": "untouched/keep_me.txt",
+      "remain_untouched": true,
+      "sha256": "14d480b8d40e7845dc9e75ade5368774fbaf84d34ac92304be9afb9f102fa673",
+      "size": 65,
+      "touched_by": []
+    },
+    {
+      "duplicate_group": null,
+      "entry_type": "file",
+      "expected_category": "uncertain-invoice",
+      "path": "untouched/statement_maybe.txt",
+      "remain_untouched": true,
+      "sha256": "9384d56176048e8ae7cb45402316518c643214a448edecc7b5000358a3d6558b",
+      "size": 77,
+      "touched_by": []
+    }
+  ],
+  "generator_version": 1,
+  "manifest_excludes": [
+    ".demo_workspace_manifest.json"
+  ],
+  "workspace_name": "demo_workspace"
+}

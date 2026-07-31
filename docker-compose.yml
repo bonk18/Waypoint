@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - waypoint-workspace:/workspace/demo_workspace
+      - waypoint-data:/data
+
+volumes:
+  waypoint-workspace:
+  waypoint-data:
