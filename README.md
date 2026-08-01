@@ -2,7 +2,7 @@
 
 Waypoint is a local-first autonomous file-workflow agent. It converts an instruction into a typed plan, captures the expected filesystem state, requires explicit approval, executes only registered Python tools inside one workspace, records an audit trail, and supports hash-verified undo.
 
-**Release status:** `0.1.0-alpha.1`, Linux-first source release candidate. No open-source license has been selected yet; public open-source publication is blocked until the owner adds one.
+**Release status:** `0.1.0-alpha.1`, Linux-first source release candidate.
 
 ## Core Capabilities
 
@@ -251,8 +251,8 @@ Read [SECURITY.md](SECURITY.md) before exposing the service beyond loopback. Do 
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Public contributions should not be accepted until the owner selects a license and contribution terms.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Currently, this repository does not accept any code contributions. However, users are welcome to raise issues or provide suggestions.
 
 ## License
 
-No license has been selected. All rights remain with the repository owner by default. Add an owner-approved license before describing this repository as open source or publishing a public v0.1 release.
+This project is licensed under the [GNU General Public License v3.0 (GPLv3)](LICENSE).

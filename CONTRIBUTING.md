@@ -10,4 +10,4 @@ Waypoint v0.1 is a Linux-first Python/React project. Before opening a pull reque
 
 Use synthetic fixtures only. Never commit user workspaces, private documents, databases, logs, `.env` files, model files, or credentials. Safety changes should include real temporary-filesystem tests and preserve approval/precondition/undo invariants.
 
-The repository does not yet have an owner-selected open-source license. External contribution terms must be decided before accepting public contributions.
+Currently, this repository does not accept any code contributions. However, users are welcome to raise issues or provide suggestions.
